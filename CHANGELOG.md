@@ -2,6 +2,23 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.3.1] - Unreleased
+
+### Added
+
+- Tests with a real Teachable Machine model, exported as both floating point and quantized. Its predictions are compared with values calculated separately in TensorFlow 2.3.0.
+- Installation instructions for uv, Poetry, PDM, Pipenv, pixi and conda environments, and manual steps for 32-bit Raspberry Pi OS on a 64-bit kernel (the default on Raspberry Pi 4 and 5).
+- The automated tests now also run every week, on Macs with an Intel processor and Windows on ARM, and on more Python versions on Windows, macOS and Linux ARM.
+
+### Changed
+
+- The documentation now states the real limits: Python 3.15 isn't supported yet, Windows needs Python 3.10 or later, Macs with an Intel processor need Python 3.9 to 3.11, and Edge TPU exports aren't supported.
+- The PyPI page has a shorter summary, keywords, the supported operating systems, and a link to report issues.
+
+### Fixed
+
+- **Models couldn't load on Macs with an Intel processor and on 32-bit Raspberry Pi OS**: the last runtimes for these systems are built for NumPy 1, but NumPy 2 was installed with them. NumPy is now kept below 2 there.
+
 ## [1.3.0] - 2026-10-29
 
 ### Changed

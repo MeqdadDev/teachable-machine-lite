@@ -17,6 +17,11 @@ TensorFlow Lite format.
 | **Quantized** | `model.tflite` | Raspberry Pi and small devices: smaller and faster |
 | **Floating point** | `model_unquant.tflite` | Slightly more accurate |
 
+!!! note "Don't choose EdgeTPU"
+
+    That export (`model_edgetpu.tflite`) only runs on Google's Coral hardware, which this package
+    doesn't support.
+
 `model.tflite` is the package's default `model_path`. For a floating point export, pass its name:
 
 ```python

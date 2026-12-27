@@ -1,0 +1,3 @@
+0 Circle
+1 Triangle
+2 Stripes

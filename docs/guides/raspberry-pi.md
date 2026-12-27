@@ -35,5 +35,5 @@ first. See [Images and Camera Frames](images-and-frames.md).
 
 ## 32-bit Raspberry Pi OS
 
-On 32-bit Raspberry Pi OS the package uses `tflite-runtime`, which supports Python 3.11 or earlier
-and needs NumPy below 2. See [Requirements](../getting-started/requirements.md).
+It needs Python 3.11 or earlier and, on Raspberry Pi 4 and 5, a manual installation. Follow the
+[32-bit steps](../getting-started/installation.md#raspberry-pi-32-bit).
