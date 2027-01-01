@@ -16,9 +16,17 @@ pip install tflite-runtime    # 32-bit Raspberry Pi OS, Python 3.11 or earlier
 
 If you use a virtual environment, check that it's activated.
 
-## NumPy errors on 32-bit Raspberry Pi OS
+## `No matching distribution found for ai-edge-litert`
 
-`tflite-runtime` is compiled against NumPy 1.x and crashes with NumPy 2:
+LiteRT has no version for your system and Python. The usual causes are Python 3.15, Python 3.9 on Windows, Python
+3.12 or later on an [Intel Mac](../getting-started/installation.md#intel-macs), and
+[32-bit Raspberry Pi OS](../getting-started/installation.md#raspberry-pi-32-bit). See
+[Supported platforms](../getting-started/requirements.md#supported-platforms).
+
+## `returned a result with an exception set`
+
+On an Intel Mac or 32-bit Raspberry Pi OS, this means NumPy 2 is installed. The runtime for these
+systems needs NumPy 1:
 
 ```bash
 pip install "numpy<2"
@@ -33,7 +41,9 @@ program in, which isn't always the folder the script is in. A floating point exp
 ## `RuntimeError: Error loading model`
 
 The file exists but the runtime can't load it. Make sure it's the `.tflite` file from the
-**TensorFlow Lite** export tab and that the download is complete. A Keras `.h5` file needs the
+**TensorFlow Lite** export tab and that the download is complete. The **EdgeTPU** export
+(`model_edgetpu.tflite`) isn't supported: export the model again as Quantized. On Windows, also
+check that the path to the model has only English letters. A Keras `.h5` file needs the
 [Teachable Machine](https://meqdaddev.github.io/teachable-machine/) package instead.
 
 ## The labels are wrong

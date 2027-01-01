@@ -31,16 +31,18 @@ Read more about the project (requirements, installation, examples and more) in t
 For detailed information about package requirements and supported platforms, please visit our [documentation](https://meqdaddev.github.io/teachable-machine-lite/getting-started/requirements/)
 
 ```
-Python >= 3.9
+Python 3.9 to 3.14
 ```
 
-Works with NumPy 1.x and 2.x. On Raspberry Pi, use the **64-bit** Raspberry Pi OS.
+On Raspberry Pi, use the **64-bit** Raspberry Pi OS. Windows needs Python 3.10 or later, and Macs with an Intel processor need Python 3.9 to 3.11. See [supported platforms](https://meqdaddev.github.io/teachable-machine-lite/getting-started/requirements/#supported-platforms).
 
 ## How to install Teachable Machine Lite Package
 
 ```bash
 pip install teachable-machine-lite
 ```
+
+It also works with uv, Poetry, PDM, Pipenv, pixi and conda environments: see the [installation guide](https://meqdaddev.github.io/teachable-machine-lite/getting-started/installation/).
 
 On Raspberry Pi OS, install inside a virtual environment; see the [installation guide](https://meqdaddev.github.io/teachable-machine-lite/getting-started/installation/#how-to-install-on-raspberry-pi-os).
 
